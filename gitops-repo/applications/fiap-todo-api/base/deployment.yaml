@@ -17,7 +17,6 @@ spec:
       containers:
       - name: api
         image: fiap-todo-api:v1.0.0
-        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 3000
         resources:
