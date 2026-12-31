@@ -1,18 +1,10 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
-
-namespace: fiap-todo-prod
-
 resources:
 - ../../base
-
-patchesStrategicMerge:
-- deployment-patch.yaml
-
-commonLabels:
-  environment: production
-
 images:
 - name: fiap-todo-api
   newName: fiap-todo-api
   newTag: v1.0.0
+patches:
+- path: deployment-patch.yaml
