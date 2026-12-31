@@ -3,22 +3,15 @@ kind: Deployment
 metadata:
   name: fiap-todo-api
 spec:
-  replicas: 3
+  replicas: 5
   template:
     spec:
       containers:
-      - name: fiap-todo-api
-        env:
-        - name: NODE_ENV
-          value: "production"
-        - name: ENVIRONMENT
-          value: "production"
-        - name: DEPLOYMENT_TYPE
-          value: "gitops-production"
+      - name: api
         resources:
           requests:
+            memory: "128Mi"
+            cpu: "100m"
+          limits:
             memory: "256Mi"
             cpu: "200m"
-          limits:
-            memory: "512Mi"
-            cpu: "500m"
