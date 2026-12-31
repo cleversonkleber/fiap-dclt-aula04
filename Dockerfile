@@ -83,7 +83,7 @@ HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
 LABEL maintainer="FIAP DevOps Course" \
       version="1.0.0" \
       description="FIAP Todo API for CI/CD demonstrations" \
-      org.opencontainers.image.source="https://github.com/fiap/fiap-dclt-aula03"
+      org.opencontainers.image.source="https://github.com/cleversonkleber/fiap-dclt-aula04"
 
 # ============================================
 # COMANDO DE INICIALIZAÇÃO

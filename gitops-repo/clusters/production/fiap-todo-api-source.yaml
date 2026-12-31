@@ -4,8 +4,8 @@ metadata:
   name: fiap-todo-api
   namespace: flux-system
 spec:
-  interval: 1m                    # Verifica a cada 1 minuto
-  url: https://github.com/josenetoo/fiap-dclt-aula04
+  interval: 1m # Verifica a cada 1 minuto
+  url: https://github.com/cleversonkleber/fiap-dclt-aula04
   ref:
     branch: main
   ignore: |
