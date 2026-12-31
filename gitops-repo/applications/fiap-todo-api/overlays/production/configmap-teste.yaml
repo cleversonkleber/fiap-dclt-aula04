@@ -1,6 +1,0 @@
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: teste-prune-gitops
-data:
-  AMBIENTE: "producao-local"
