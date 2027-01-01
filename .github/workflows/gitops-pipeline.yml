@@ -41,8 +41,8 @@ jobs:
         id: set-tag
         run: |
           IMAGE_LOWER=$(echo "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}" | tr '[:upper:]' '[:lower:]')
-          echo "tag=${{ github.sha }}" >> $GITHUB_OUTPUT
-          echo "full_image=${IMAGE_LOWER}:${{ github.sha }}" >> $GITHUB_OUTPUT
+          echo "tag=1.0.${{ github.run_number }}" >> $GITHUB_OUTPUT
+          echo "full_image=${IMAGE_LOWER}:1.0.${{ github.run_number }}" >> $GITHUB_OUTPUT
 
       - name: 🐳 Build, tag, and push image
         env:
