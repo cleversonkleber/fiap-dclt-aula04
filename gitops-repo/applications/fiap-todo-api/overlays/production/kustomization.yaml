@@ -4,7 +4,7 @@ resources:
 - ../../base
 images:
 - name: fiap-todo-api
-  newName: fiap-todo-api
-  newTag: v1.0.0
+  newName: ghcr.io/cleversonkleber/fiap-todo-api
+  newTag: 52b1a91b053e228c6fbfdc790e89fb3d917fc8db
 patches:
 - path: deployment-patch.yaml
