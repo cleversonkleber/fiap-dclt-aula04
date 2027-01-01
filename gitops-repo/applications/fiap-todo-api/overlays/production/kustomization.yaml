@@ -5,6 +5,6 @@ resources:
 images:
 - name: fiap-todo-api
   newName: ghcr.io/cleversonkleber/fiap-todo-api
-  newTag: 52b1a91b053e228c6fbfdc790e89fb3d917fc8db
+  newTag: 1.0.0 # {"$imagepolicy": "flux-system:fiap-todo-api:tag"}
 patches:
 - path: deployment-patch.yaml

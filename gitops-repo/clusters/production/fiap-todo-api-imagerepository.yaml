@@ -1,0 +1,8 @@
+apiVersion: image.toolkit.fluxcd.io/v1
+kind: ImageRepository
+metadata:
+  name: fiap-todo-api
+  namespace: flux-system
+spec:
+  image: ghcr.io/cleversonkleber/fiap-todo-api
+  interval: 1m
